@@ -104,22 +104,6 @@ Exponential service times introduce excessive variance, causing queue explosion.
 
 Reduced variance in service times stabilizes the mempool and produces realistic delays.
 
-Repository Structure
-.
-├── model_mm1.py              # M/M/1 simulation (exponential block times)
-├── model_mg1.py              # M/G/1 simulation (gamma-distributed block times)
-├── plots/
-│   ├── mm1_queue_length.png
-│   ├── mm1_wait_vs_fee.png
-│   ├── mg1_queue_length.png
-│   └── mg1_wait_vs_fee.png
-├── logs/
-│   ├── log_queue_length_mmk.csv
-│   ├── log_wait_times_mmk.csv
-│   ├── log_queue_length_mgk.csv
-│   └── log_wait_times_mgk.csv
-├── report.pdf                # Full mathematical analysis and discussion
-└── README.md
 
 How to Run
 Requirements
